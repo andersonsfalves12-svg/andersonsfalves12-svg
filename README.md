@@ -9,8 +9,8 @@
   <a href="https://www.linkedin.com/in/anderson-francisco-backend/">
     <img src="https://img.shields.io/badge/LinkedIn-Ânderson%20Francisco-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:anderfrancisco2008@gmail.com">
-    <img src="https://img.shields.io/badge/Email-anderfrancisco2008@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+        <a href="mailto:anderfrancisco20088@gmail.com">
+    <img src="https://img.shields.io/badge/Email-anderfrancisco20088@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
 
@@ -59,5 +59,5 @@ Aplicação web full-stack para acompanhamento de treinos de calistenia e cálcu
 ## 📫 Contato
 
 - **LinkedIn:** [Ânderson Francisco](https://www.linkedin.com/in/anderson-francisco-backend/)
-- **Email:** [anderfrancisco2008@gmail.com](mailto:anderfrancisco2008@gmail.com)
+- **Email:** [anderfrancisco20088@gmail.com](mailto:anderfrancisco20088@gmail.com)
 - **GitHub:** [github.com/andersonsfalves12-svg](https://github.com/andersonsfalves12-svg)
